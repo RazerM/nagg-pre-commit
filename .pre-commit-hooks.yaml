@@ -1,0 +1,15 @@
+- id: nagg-check
+  name: nagg check
+  description: Find common problems in GDScript code
+  entry: nagg check
+  language: python
+  types: [gdscript]
+  require_serial: true
+
+- id: nagg-format
+  name: nagg format
+  description: Format GDScript code
+  entry: nagg format
+  language: python
+  types: [gdscript]
+  require_serial: true
