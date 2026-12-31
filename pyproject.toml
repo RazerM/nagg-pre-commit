@@ -3,5 +3,17 @@ name = "nagg-pre-commit"
 version = "0.0.0"
 dependencies = ["nagg==0.1.0"]
 
+[dependency-groups]
+dev = ["ruff==0.17.8"]
+
+[tool.ruff.lint]
+extend-select = [
+    "RUF", # ruff
+    "TC006", # flake8-type-checking
+]
+ignore = [
+    "PT031", # makes tests harder to read by moving code out of pytest.warns blocks
+]
+
 [tool.setuptools]
 py-modules = []
