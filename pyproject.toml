@@ -1,7 +1,7 @@
 [project]
 name = "nagg-pre-commit"
 version = "0.0.0"
-dependencies = ["nagg==0.1.0a0"]
+dependencies = ["nagg==0.1.0"]
 
 [tool.setuptools]
 py-modules = []
